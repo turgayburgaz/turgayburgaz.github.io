@@ -23,16 +23,22 @@
 <div lang="en" id="en">
   <header>
     <h1>Dipten: Privacy Policy</h1>
-    <p class="meta">Last updated: December 27, 2026 · <a href="#tr">Türkçe</a></p>
+    <p class="meta">Last updated: December 30, 2026 · <a href="#tr">Türkçe</a></p>
   </header>
   <p>Dipten is a mobile game developed by KMBT Solutions (“we”). This page explains what data the game uses and why.</p>
   <br />
   <section>
     <h2>In short</h2>
-    <ul><li>You never sign up. We do not ask for your name, email address, phone number or age.</li><li>The game asks our server which version is current. This request contains no account and nothing about how you play. If you only play The Climb and do not allow game statistics, nothing else is sent.</li><li>The Daily Challenge (called the Daily Pit in earlier versions) has a leaderboard. It uses an anonymous account and your scores.</li><li>Game statistics are optional. They are off until you allow them, and you can turn them off at any time.</li><li>The game contains no ads. We do not sell your data or use it for advertising.</li></ul>
+    <p>You can play without joining a leaderboard. You do not need to give us your real name, email, phone number or age. We check for game updates. In versions with World Rankings you can choose to publish an Endless Pit record. Game statistics are a separate choice and stay off until you agree. We have no ads and do not sell your data.</p>
   </section>
   <section>
-    <h2>What we collect in the Daily Challenge</h2>
+    <h2>Endless Pit world rankings</h2>
+    <p>When you choose “Join the rankings”, we create or reuse an anonymous Firebase account on this device. We store its identifier, your profile nickname (or Climber), a player code, your best stone and score, submission times, request limits and verification or moderation status. Other players can see your nickname, code, rank, stone and score in the top 100. Your account ID stays private. Pick a nickname that does not reveal personal information. Changing it in your profile updates the public name when synced.</p>
+    <p>When a finished run could improve your record, the game sends the course seed, rules version, number of presses, duration, stone and score. To check leading scores we may also request the timing of presses and releases during that run. We use these timings to replay the climb and do not keep them on our leaderboard server after verification. The game can keep a pending record locally and retry after reconnecting.</p>
+    <p>Firebase App Check uses Google Play Integrity on Android and Apple App Attest on iOS to check the app and device for ranking requests. Google or Apple processes integrity evidence and technical connection information under its own terms. App Check issues a temporary token. Players never see the token. You can keep playing locally if verification fails.</p>
+  </section>
+  <section>
+    <h2>Daily Challenge in older versions</h2>
     <p>When you open the Daily Challenge leaderboard or finish a Daily Challenge climb with a new daily best, the game connects to our server and stores:</p>
     <ul><li><b>An anonymous account ID</b>, a random code created automatically, with the dates the account was created and last used.</li><li><b>A nickname</b> chosen at random by our server, such as “Iron Raven 482”. You cannot type a name.</li><li><b>Your climb</b>: the score, the stone you reached, the time, whether you escaped, and when it was sent. The game also sends the moments you pressed and released the screen, so our server can check the score. These moments are not stored after the check.</li></ul>
     <p>Since version 1.0 (3), the game also sends its version number and whether the phone is an Android or an iPhone with the climb. Our server uses this only to refuse climbs from versions that are too old, because their rules may differ. It is not stored with your score.</p>
@@ -47,15 +53,15 @@
     <p>Game statistics arrive with an update after version 1.0 (1). Earlier versions do not collect them. The game asks once whether it may collect statistics. If you say no, nothing described in this section is sent and the game plays the same. If you allow it, we use Google Analytics for Firebase, which receives:</p>
     <ul><li><b>How you play</b>: climbs started and finished, the stone where you fell or left and why, score, time, rope, hook throws and centre landings, Daily Challenge tries used, menu buttons you tap, and your language and sound settings.</li><li><b>When you play</b>: first opening, visits and how long they last, game updates and, on Android, removal of the game.</li><li><b>Your device</b>: model, operating system, language and game version.</li><li><b>Your approximate location</b>, such as country and city, which Google derives from your IP address. We never ask for your exact location.</li><li><b>A random installation ID</b> that Google creates for this copy of the game. It is not your leaderboard account, and we do not send your nickname or account ID with the statistics.</li></ul>
     <p>We have switched off the advertising ID, ad personalization and Google signals. We use the statistics only to see where the game is too hard, unclear or broken, and to improve it.</p>
-    <p>To change your mind, tap the language button at the top left of the main menu, then “Game statistics”. Turning it off stops the collection and deletes the random installation ID from your phone.</p>
+    <p>In Settings, change “Game statistics” at any time. Older versions use the language menu. Turning it off stops collection and resets the analytics identifier on your phone.</p>
   </section>
   <section>
     <h2>What stays on your phone</h2>
-    <p>Your records, your language, sound, rope and statistics choices, and the key to your anonymous account are stored on your phone. Climbs waiting for a connection are kept there until they are sent.</p>
+    <p>Settings, achievements, local records, the current climb and the key to the anonymous account stay on this device. If you have not joined World Rankings, your profile nickname stays on the device. A pending score can be replaced by a better one or removed by deleting online data.</p>
   </section>
   <section>
     <h2>Why we use this data</h2>
-    <p>We use Daily Challenge data only to run the leaderboard: to show ranks, to keep your best score of the day and to prevent false scores. We use game statistics, with your consent, only to understand and improve the game.</p>
+    <p>We use leaderboard data to show rankings, verify records, prevent abuse and handle deletion requests. With your separate consent, we use game statistics to understand and improve the game.</p>
   </section>
   <section>
     <h2>Who processes it</h2>
@@ -63,7 +69,7 @@
   </section>
   <section>
     <h2>How long we keep it, and how to delete it</h2>
-    <p>We keep leaderboard data until you delete it. In the game, tap the language button at the top left of the main menu, then “Delete my data”. Your account, nickname and scores are deleted from our server right away. Removing the game from your phone does not delete them. See <a href="../delete-data/">how to delete your data</a>, also if you no longer have the game.</p><p>Google Analytics keeps the statistics linked to your random installation ID for up to 14 months. Totals that no longer point to any device may be kept longer. “Delete my data” also turns statistics off.</p>
+    <p>We keep leaderboard records until you delete your account or we remove them for moderation. In Settings choose “Delete my data” and confirm while online. In older versions use the language menu. This deletes the account, online nickname, player code, records and pending submission. A cached list on other devices can show the old result until it refreshes. Removing the game alone does not delete online data. See <a href="../delete-data/">deletion instructions</a> if you no longer have access.</p><p>Google Analytics keeps statistics tied to a random installation ID for up to 14 months. Aggregated data may be kept longer. Deleting data in the game also turns statistics off.</p>
   </section>
   <section>
     <h2>Your rights</h2>
@@ -86,16 +92,22 @@
 <div lang="tr" id="tr">
   <header>
     <h1>Dipten: Gizlilik Politikası</h1>
-    <p class="meta">Son güncelleme: 27 Aralık 2026 · <a href="#en">English</a></p>
+    <p class="meta">Son güncelleme: 30 Aralık 2026 · <a href="#en">English</a></p>
   </header>
   <p>Dipten, KMBT Solutions (“biz”) tarafından geliştirilen bir mobil oyundur. Bu sayfa oyunun hangi verileri neden kullandığını anlatır.</p>
   <br />
   <section>
     <h2>Kısaca</h2>
-    <ul><li>Üye olmazsın. Adını, e-posta adresini, telefon numaranı ya da yaşını sormayız.</li><li>Oyun, sunucumuza güncel sürümün hangisi olduğunu sorar. Bu soruda hesabın ya da nasıl oynadığın yer almaz. Yalnızca Tırmanış oynar ve oyun istatistiklerine izin vermezsen başka bir şey gönderilmez.</li><li>Günlük Yarış’ın (önceki sürümlerdeki adı Günün Çukuru) bir sıralaması var. Bunun için anonim bir hesap ve puanların kullanılır.</li><li>Oyun istatistikleri isteğe bağlıdır. Sen izin verene kadar kapalıdır, istediğin zaman kapatabilirsin.</li><li>Oyunda reklam yok. Verilerini satmayız, reklam için kullanmayız.</li></ul>
+    <p>Sıralamaya katılmadan oynayabilirsin. Gerçek adını, e-posta adresini, telefon numaranı veya yaşını istemeyiz. Oyun güncellemeleri kontrol eder. Dünya Sıralaması bulunan sürümlerde Sonsuz Çukur rekorunu yayınlamayı seçebilirsin. Oyun istatistikleri ayrı bir tercihtir ve izin verene kadar kapalı kalır. Reklam göstermeyiz ve verilerini satmayız.</p>
   </section>
   <section>
-    <h2>Günlük Yarış’ta topladıklarımız</h2>
+    <h2>Sonsuz Çukur dünya sıralaması</h2>
+    <p>“Sıralamaya katıl” seçeneğiyle bu cihazda anonim bir Firebase hesabı oluşturur veya mevcut hesabını kullanırız. Hesap kimliğini, profilindeki takma adı (boşsa Climber), oyuncu kodunu, en yüksek taşını ve puanını, gönderim zamanlarını, istek sayaçlarını, doğrulama ve kural ihlali durumunu saklarız. İlk 100’de diğer oyuncular takma adını, kodunu, sıranı, taşını ve puanını görebilir. Hesap kimliğin gizli kalır. Kişisel bilgi içermeyen bir ad seç. Profilden değiştirdiğinde bağlantı kurulunca listedeki adın da güncellenir.</p>
+    <p>Biten bir tur rekorunu geliştirebilecekse parkuru oluşturan sayı, kural sürümü, basış sayısı, süre, taş ve puan gönderilir. Üst sıralara aday derecelerde o turdaki basma ve bırakma zamanlarını da isteyebiliriz. Tırmanışı bu bilgilerle yeniden oynatır, doğrulamadan sonra bu zamanları sıralama sunucusunda saklamayız. Bağlantı kesilirse oyun bekleyen rekoru cihazda tutup tekrar gönderebilir.</p>
+    <p>Firebase App Check, sıralama isteklerinde uygulama ve cihaz bütünlüğünü Android’de Google Play Integrity, iOS’ta Apple App Attest ile denetler. Google veya Apple doğrulama bilgilerini ve teknik bağlantı verilerini kendi koşullarına göre işler. App Check geçici bir doğrulama kodu üretir. Başka oyuncular bu kodu göremez. Doğrulama başarısız olursa cihazında oynamaya devam edebilirsin.</p>
+  </section>
+  <section>
+    <h2>Eski sürümlerde Günlük Yarış</h2>
     <p>Günlük Yarış sıralamasını açtığında ya da günün en iyi puanını yaptığında oyun sunucumuza bağlanır ve şunlar kaydedilir:</p>
     <ul><li><b>Anonim hesap kimliği</b>: kendiliğinden oluşturulan rastgele bir kod ile hesabın açıldığı ve son kullanıldığı tarih.</li><li><b>Takma ad</b>: sunucumuzun rastgele seçtiği bir ad, örneğin “Iron Raven 482”. Kendin ad yazamazsın.</li><li><b>Tırmanışın</b>: puan, ulaştığın taş, süre, kurtulup kurtulmadığın ve gönderilme zamanı. Oyun, sunucumuz puanı kontrol edebilsin diye ekrana bastığın ve bıraktığın anları da gönderir. Bu anlar kontrolden sonra saklanmaz.</li></ul>
     <p>1.0 (3) sürümünden itibaren tırmanışla birlikte oyunun sürüm numarası ve telefonun Android mi iPhone mu olduğu da gönderilir. Sunucumuz bunu yalnızca çok eski sürümlerden gelen tırmanışları reddetmek için kullanır, çünkü onların kuralları farklı olabilir. Puanınla birlikte saklanmaz.</p>
@@ -110,15 +122,15 @@
     <p>Oyun istatistikleri 1.0 (1) sürümünden sonraki bir güncellemeyle gelir. Daha eski sürümler bunları toplamaz. Oyun, istatistik toplayıp toplayamayacağını bir kez sorar. Hayır dersen bu bölümde yazılanların hiçbiri gönderilmez ve oyun aynı şekilde oynanır. İzin verirsen Google Analytics for Firebase kullanırız. Ona şunlar gider:</p>
     <ul><li><b>Nasıl oynadığın</b>: başlayan ve biten tırmanışlar, düştüğün ya da oyundan çıktığın taş ve düşme nedeni, puan, süre, ip, kanca atışları ve tam orta inişler, Günlük Yarış’ta kullandığın haklar, dokunduğun menü düğmeleri, dil ve ses ayarın.</li><li><b>Ne zaman oynadığın</b>: ilk açılış, oyuna girişlerin ve ne kadar sürdükleri, oyun güncellemeleri, Android’de oyunun kaldırılması.</li><li><b>Cihazın</b>: model, işletim sistemi, dil ve oyun sürümü.</li><li><b>Yaklaşık konumun</b>: Google’ın IP adresinden çıkardığı ülke ve şehir gibi bilgiler. Kesin konumunu hiç istemeyiz.</li><li><b>Rastgele bir kurulum kimliği</b>: Google bunu oyunun telefonundaki kopyası için oluşturur. Sıralama hesabın değildir. Takma adını ve hesap kimliğini istatistiklerle göndermeyiz.</li></ul>
     <p>Reklam kimliğini, kişiselleştirilmiş reklamları ve Google sinyallerini kapattık. İstatistikleri yalnızca oyunun nerede fazla zor, anlaşılmaz ya da bozuk olduğunu görmek ve oyunu geliştirmek için kullanırız.</p>
-    <p>Kararını değiştirmek için ana ekranın sol üstündeki dil düğmesine, sonra “Oyun istatistikleri”ne dokun. Kapatınca toplama durur ve rastgele kurulum kimliği telefonundan silinir.</p>
+    <p>Ayarlar’dan “Oyun istatistikleri” tercihini değiştirebilirsin. Eski sürümlerde dil menüsünü kullan. Kapatınca veri toplama durur ve telefonundaki istatistik kimliği sıfırlanır.</p>
   </section>
   <section>
     <h2>Telefonunda kalanlar</h2>
-    <p>Rekorların, dil, ses, ip ve istatistik tercihlerin ile anonim hesabının anahtarı telefonunda saklanır. Bağlantı bekleyen tırmanışlar gönderilene kadar orada kalır.</p>
+    <p>Ayarların, başarımların, yerel rekorların, devam eden turun ve anonim hesabının anahtarı cihazında kalır. Dünya Sıralaması’na katılmazsan profil adın da cihazında kalır. Bekleyen bir rekorun yerini daha iyisi alabilir. Çevrimiçi verilerini silerek gönderimi iptal edebilirsin.</p>
   </section>
   <section>
     <h2>Neden kullanıyoruz</h2>
-    <p>Günlük Yarış verilerini yalnızca sıralama için kullanırız: sıranı göstermek, günün en iyi puanını saklamak ve sahte puanları önlemek. Oyun istatistiklerini, senin izninle, yalnızca oyunu anlamak ve geliştirmek için kullanırız.</p>
+    <p>Sıralama verilerini dereceleri göstermek, rekorları doğrulamak, kötüye kullanımı önlemek ve silme taleplerini karşılamak için işleriz. Oyun istatistiklerini ayrıca izin verdiğinde oyunu anlamak ve geliştirmek için kullanırız.</p>
   </section>
   <section>
     <h2>Kim işliyor</h2>
@@ -126,7 +138,7 @@
   </section>
   <section>
     <h2>Ne kadar saklıyoruz, nasıl silinir</h2>
-    <p>Sıralama verilerini sen silene kadar saklarız. Oyunda ana ekranın sol üstündeki dil düğmesine, sonra “Verilerimi sil”e dokun. Hesabın, takma adın ve puanların sunucumuzdan hemen silinir. Oyunu telefondan kaldırmak bunları silmez. Oyun artık sende değilse <a href="../delete-data/#tr">veri silme sayfasına</a> bak.</p><p>Google Analytics, rastgele kurulum kimliğine bağlı istatistikleri en fazla 14 ay saklar. Hiçbir cihazı göstermeyen toplamlar daha uzun kalabilir. “Verilerimi sil” istatistikleri de kapatır.</p>
+    <p>Sıralama kaydın, hesabını silene veya kural ihlali nedeniyle kaldırılana kadar saklanır. İnternete bağlıyken Ayarlar’dan “Verilerimi sil”i seçip onayla. Eski sürümlerde dil menüsünü kullan. Hesabın, çevrimiçi takma adın, oyuncu kodun, derecelerin ve bekleyen gönderimin silinir. Diğer cihazlarda liste yenilenene kadar eski sonucun görünebilir. Uygulamayı kaldırmak çevrimiçi kayıtları silmez. Oyuna erişemiyorsan <a href="../delete-data/#tr">silme yönergelerine</a> bak.</p><p>Google Analytics, rastgele kurulum kimliğine bağlı istatistikleri en fazla 14 ay saklar. Toplu veriler daha uzun süre tutulabilir. Oyundan verilerini silmek istatistikleri de kapatır.</p>
   </section>
   <section>
     <h2>Hakların</h2>
