@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081419">
+  <title>Dipten · Çukurdan kaçabilir misin?</title>
+  <meta name="description" content="99 taş. Tek bir ip. Çukurdan kaçabilir misin?">
+  <link rel="canonical" href="https://turgayburgaz.github.io/dipten/play/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dipten">
+  <meta property="og:description" content="99 taş. Tek bir ip. · 99 stones. One rope.">
+  <meta property="og:url" content="https://turgayburgaz.github.io/dipten/play/">
+  <meta property="og:image" content="https://turgayburgaz.github.io/dipten/play/dipten.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Dipten">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      font: 1rem/1.4 system-ui, sans-serif; color: #fff0d8; text-align: center;
+      background: radial-gradient(ellipse at 50% 14%, #17353a, transparent 70%), #081419;
+    }
+    main { width: min(100%, 52rem); padding-bottom: 1.25rem }
+    header, footer, .languages { display: flex; align-items: center; justify-content: center }
+    header { justify-content: flex-end; padding: .5rem 1rem }
+    button { font: inherit; font-weight: 700; color: #b5c7c6; background: none;
+      border: 0; min-width: 44px; min-height: 44px; cursor: pointer }
+    button[aria-pressed=true] { color: #ffd088; text-decoration: underline; text-underline-offset: .35em }
+    img { display: block; width: 100%; height: auto;
+      mask-image: linear-gradient(black 77%, transparent); border-radius: 1rem }
+    .intro { position: relative; margin: -1rem 1rem 1.6rem }
+    p { color: #ffc676; font-weight: 750; margin: 0; letter-spacing: .14em; font-size: .84rem }
+    h1 { font-size: clamp(1.6rem, 5vw, 2.65rem); margin: .4rem 0; line-height: 1.15;
+      letter-spacing: -.035em; text-wrap: balance }
+    .stores { display: flex; justify-content: center; gap: .8rem; padding: 0 1rem }
+    .store { display: flex; align-items: center; justify-content: center; gap: .6rem;
+      border: 1px solid #375058; background: #102328; color: #d3e3e2; padding: 1rem;
+      border-radius: .8rem; width: 18rem; font-weight: 650; text-decoration: none }
+    .store[href] { background: #ffc676; border-color: #ffdca4; color: #101b1d }
+    .store[href]:hover { background: #ffdaa0 }
+    .store::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%;
+      flex-shrink: 0; background: #ffc676 }
+    .store[href]::before { display: none }
+    .store[href]::after { content: "↗" }
+    .device:not([href]) { color: #ffe1af; border-color: #b0804b; background: #29241f }
+    footer { margin-top: 1.4rem; gap: 1rem; font-size: .85rem }
+    footer a { padding: .75rem 0; color: #b6caca; text-underline-offset: .22rem }
+    :focus-visible { outline: 3px solid #fff; outline-offset: 3px }
+    :lang(tr) [lang=en], :lang(en) [lang=tr], [hidden] { display: none }
+    @media (max-width: 52rem) { img { border-radius: 0 } }
+    @media (max-width: 40rem) {
+      .intro { margin-top: .5rem }
+      .stores { flex-direction: column; align-items: center }
+      .store { width: min(100%, 22rem) }
+      .device { padding-block: 1.25rem }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="languages" hidden>
+        <button type="button" data-lang="tr" aria-label="Türkçe">TR</button>
+        <button type="button" data-lang="en" aria-label="English">EN</button>
+      </div>
+    </header>
+    <img src="dipten.png" width="1024" height="500" alt="Dipten">
+    <div class="intro">
+      <p><span lang="tr">99 TAŞ. TEK BİR İP.</span><span lang="en">99 STONES. ONE ROPE.</span></p>
+      <h1><span lang="tr">Çukurdan kaçabilir misin?</span><span lang="en">Can you escape the pit?</span></h1>
+    </div>
+    <div class="stores">
+      <a class="store" id="ios">
+        <span lang="tr">Yakında App Store’da</span><span lang="en">Coming soon to the App Store</span>
+      </a>
+      <a class="store" id="android">
+        <span lang="tr">Yakında Google Play'de</span><span lang="en">Coming soon to Google Play</span>
+      </a>
+    </div>
+    <footer>
+      <a href="../privacy-policy/"><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></a>
+      <a href="../terms-of-service/"><span lang="tr">Kullanım koşulları</span><span lang="en">Terms of use</span></a>
+    </footer>
+  </main>
+  <script>
+    // Enable each store only after its public listing is accessible.
+    const released = { ios: false, android: false };
+    const stores = {
+      ios: ["https://apps.apple.com/app/id6851351063", "App Store’da aç", "View on the App Store"],
+      android: ["https://play.google.com/store/apps/details?id=com.dipten.oyun", "Google Play'de aç", "View on Google Play"]
+    };
+    const ua = navigator.userAgent;
+    const appleMobile = /iPhone|iPad|iPod/i.test(ua) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const device = /Android/i.test(ua) ? "android" : appleMobile ? "ios" : null;
+    const preview = /bot|crawler|spider|preview|facebookexternalhit|WhatsApp|TelegramBot/i.test(ua);
+    if (device && released[device] && !preview) location.replace(stores[device][0]);
+
+    for (const [platform, [url, tr, en]] of Object.entries(stores)) {
+      const store = document.getElementById(platform);
+      if (device && !preview && platform !== device) store.hidden = true;
+      if (platform === device) store.classList.add("device");
+      if (!released[platform]) continue;
+      store.href = url;
+      store.querySelector("[lang=tr]").textContent = tr;
+      store.querySelector("[lang=en]").textContent = en;
+    }
+    const buttons = document.querySelectorAll("[data-lang]");
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.title = "Dipten · " + document.querySelector("h1 [lang=" + lang + "]").textContent;
+      for (const button of buttons) button.setAttribute("aria-pressed", button.dataset.lang === lang);
+    }
+    for (const button of buttons) button.onclick = () => setLanguage(button.dataset.lang);
+    setLanguage(/^tr\b/i.test(navigator.language) ? "tr" : "en");
+    document.querySelector(".languages").hidden = false;
+  </script>
+</body>
+</html>
